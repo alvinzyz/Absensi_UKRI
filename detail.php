@@ -4,7 +4,7 @@ include 'koneksi.php';
 if (isset($_GET['id'])) {
     $id = $_GET['id'];
     
-    $query = "SELECT * FROM absensi_ukri WHERE id = ?";
+    $query = "SELECT * FROM db_absensi WHERE id = ?";
     
     $stmt = $koneksi->prepare($query);
     $stmt->bind_param("i", $id); 
@@ -91,7 +91,7 @@ if (isset($_GET['id'])) {
             <p><strong>ID Data Absensi:</strong> <?php echo $data['id']; ?></p>
             
             <p><strong>Keterangan:</strong><br>
-            Data ini mencatat kehadiran mahasiswa dalam praktikum. Status: **<?php echo htmlspecialchars($data['status_kehadiran']); ?>**.
+            Data ini mencatat kehadiran mahasiswa dalam praktikum. Status: <?php echo htmlspecialchars($data['status_kehadiran']); ?>.
             </p>
 
             <a href="index.php" class="tombol-kembali">&laquo; Kembali ke Daftar Absensi</a>
