@@ -68,6 +68,7 @@
                 
                 <td>
                     <a href="edit.php?id=<?php echo $row['id']; ?>">Edit</a> |
+                    <a href="detail.php?id=<?php echo $row['id']; ?>">Detail</a>
                     <a href="hapus.php?id=<?php echo $row['id']; ?>" onclick="return confirm('Yakin hapus data absensi ini?')">Hapus</a>
                 </td>
                 
